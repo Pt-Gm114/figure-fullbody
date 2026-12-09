@@ -1,0 +1,701 @@
+{
+  "manifest": 2,
+  "api": 2,
+  "id": "kangel-fullbody",
+  "version": "1.0.0",
+  "name": {
+    "zh": "超天酱·全身版",
+    "en": "KAngel · Full Body",
+    "ja": "超てんちゃん・全身"
+  },
+  "about": {
+    "zh": "《主播女孩重度依赖》超天酱的原作 MV 风格 Q 版全身形象：浅金色双马尾、粉青色发带和彩色发饰，虹彩水手服、淡黄色大蝴蝶结、百褶短裙、长袜和鞋；脚底落在地面，移动时双腿轻摆，跳舞时播放完整全身姿势。",
+    "en": "A complete, transparent-background, MV-style KAngel from NEEDY STREAMER OVERLOAD, with pale blonde twin tails, pastel ribbons, iridescent sailor outfit, pleated skirt, long socks and shoes. Full-body standing, articulated walking and an 11-frame dance."
+  },
+  "author": "Personal fan pack",
+  "license": "MIT (integration code only); character artwork rights retained by WSS playground / xemono",
+  "credits": [
+    {
+      "role": "Character and original MV artwork",
+      "name": "WSS playground / xemono",
+      "url": "https://whysoserious.jp/needy/"
+    },
+    {
+      "role": "Transparent MV frame extraction",
+      "name": "wanjiaXG",
+      "url": "https://github.com/wanjiaXG/NEEDY-GIRL-OVERDOSE-DANCE"
+    },
+    {
+      "role": "Host application and API",
+      "name": "Pal AI Lab / Coopanion",
+      "url": "https://github.com/Pal-AI-Lab/Coopanion"
+    }
+  ],
+  "entry": "figure.js",
+  "export": "createKAngelBody",
+  "thumb": "thumb.png",
+  "axes": [
+    {
+      "id": "effect",
+      "name": {
+        "zh": "特效",
+        "en": "Effects"
+      },
+      "options": [
+        {
+          "id": "classic",
+          "name": {
+            "zh": "日常全身",
+            "en": "Classic"
+          },
+          "thumb": "thumb.png",
+          "accent": "#c18bdc"
+        },
+        {
+          "id": "sparkle",
+          "name": {
+            "zh": "应援星光",
+            "en": "Sparkles"
+          },
+          "thumb": "thumb.png",
+          "accent": "#ec9dcd"
+        }
+      ]
+    }
+  ],
+  "presets": [],
+  "vocab": [
+    {
+      "id": "neutral",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "平静"
+        ],
+        "en": [
+          "Neutral"
+        ]
+      },
+      "about": {
+        "zh": "完整全身站姿，眼睛睁开，嘴角微微上扬。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "happy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "开心"
+        ],
+        "en": [
+          "Happy"
+        ]
+      },
+      "about": {
+        "zh": "弯起眼睛微笑，脸颊泛粉，身旁出现小星光。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "wink",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "眨眼"
+        ],
+        "en": [
+          "Wink"
+        ]
+      },
+      "about": {
+        "zh": "轻闭一只眼睛，露出俏皮的笑容。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "love",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "喜欢"
+        ],
+        "en": [
+          "Love"
+        ]
+      },
+      "about": {
+        "zh": "眼睛变成粉色爱心，脸颊泛红并飘出爱心。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "shy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "害羞"
+        ],
+        "en": [
+          "Shy"
+        ]
+      },
+      "about": {
+        "zh": "脸颊明显泛红，保持原作眼神。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "surprised",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "惊讶"
+        ],
+        "en": [
+          "Surprised"
+        ]
+      },
+      "about": {
+        "zh": "睁大眼睛，嘴巴变成小圆口。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "angry",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "生气"
+        ],
+        "en": [
+          "Angry"
+        ]
+      },
+      "about": {
+        "zh": "眉眼变得严肃，嘴角下弯并轻微发抖。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "sad",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "难过"
+        ],
+        "en": [
+          "Sad"
+        ]
+      },
+      "about": {
+        "zh": "眉毛向内抬起、嘴角下弯，偶尔落泪。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "sleepy",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "犯困"
+        ],
+        "en": [
+          "Sleepy"
+        ]
+      },
+      "about": {
+        "zh": "眼睛半闭，嘴部收起，缓慢眨眼。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "thinking",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "思考"
+        ],
+        "en": [
+          "Thinking"
+        ]
+      },
+      "about": {
+        "zh": "收起嘴角，安静思考；由宿主显示思考提示。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "smug",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "得意"
+        ],
+        "en": [
+          "Smug"
+        ]
+      },
+      "about": {
+        "zh": "半眯眼睛，露出胸有成竹的神情。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "pout",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "嘟嘴"
+        ],
+        "en": [
+          "Pout"
+        ]
+      },
+      "about": {
+        "zh": "鼓起小嘴，脸颊微微泛红。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "worried",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "担心"
+        ],
+        "en": [
+          "Worried"
+        ]
+      },
+      "about": {
+        "zh": "眉毛向内抬起、嘴角下弯，露出担忧的眼神。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "determined",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "认真"
+        ],
+        "en": [
+          "Determined"
+        ]
+      },
+      "about": {
+        "zh": "收起笑容，眉毛向内压下。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "flustered",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "慌张"
+        ],
+        "en": [
+          "Flustered"
+        ]
+      },
+      "about": {
+        "zh": "紧闭眼睛、脸红，嘴巴微张。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "scared",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "害怕"
+        ],
+        "en": [
+          "Scared"
+        ]
+      },
+      "about": {
+        "zh": "睁大眼睛、嘴巴微张，身体轻轻发抖。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "excited",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "期待"
+        ],
+        "en": [
+          "Excited"
+        ]
+      },
+      "about": {
+        "zh": "眼睛闪着星形高光，脸颊泛粉，身旁闪烁小星光。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "cry",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "大哭"
+        ],
+        "en": [
+          "Cry"
+        ]
+      },
+      "about": {
+        "zh": "闭起眼睛，脸上流下浅蓝色眼泪。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "confused",
+      "kind": "expression",
+      "names": {
+        "zh": [
+          "疑惑"
+        ],
+        "en": [
+          "Confused"
+        ]
+      },
+      "about": {
+        "zh": "一侧眉毛抬起，头边出现像素问号。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "stand",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "站好"
+        ],
+        "en": [
+          "Stand"
+        ]
+      },
+      "about": {
+        "zh": "回到脚底落地的完整全身站姿。"
+      },
+      "seconds": 0.8,
+      "lasting": true
+    },
+    {
+      "id": "jump",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "跳跃"
+        ],
+        "en": [
+          "Jump"
+        ]
+      },
+      "about": {
+        "zh": "整个半身像向上跳起后落回。"
+      },
+      "seconds": 1.2
+    },
+    {
+      "id": "hop",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "蹦跳"
+        ],
+        "en": [
+          "Hop"
+        ]
+      },
+      "about": {
+        "zh": "整个半身像轻轻蹦一下。"
+      },
+      "seconds": 0.8
+    },
+    {
+      "id": "look",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "张望"
+        ],
+        "en": [
+          "Look"
+        ]
+      },
+      "about": {
+        "zh": "停下移动并张望，保留完整全身画面。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "turn",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "转身"
+        ],
+        "en": [
+          "Turn"
+        ]
+      },
+      "about": {
+        "zh": "镜像转向另一边。"
+      },
+      "seconds": 0.6
+    },
+    {
+      "id": "nod",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "点头"
+        ],
+        "en": [
+          "Nod"
+        ]
+      },
+      "about": {
+        "zh": "全身立绘轻微下沉，表现点头回应。"
+      },
+      "seconds": 1.1
+    },
+    {
+      "id": "shake",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "摇头"
+        ],
+        "en": [
+          "Shake"
+        ]
+      },
+      "about": {
+        "zh": "全身立绘短暂左右轻摆。"
+      },
+      "seconds": 1.1
+    },
+    {
+      "id": "spin",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "转圈"
+        ],
+        "en": [
+          "Spin"
+        ]
+      },
+      "about": {
+        "zh": "在宿主身体系统中转一圈。"
+      },
+      "seconds": 1.6
+    },
+    {
+      "id": "sit",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "休息"
+        ],
+        "en": [
+          "Sit"
+        ]
+      },
+      "about": {
+        "zh": "停止走动，轻轻放松身体，眼神安静；保留完整站姿轮廓。"
+      },
+      "seconds": 1,
+      "lasting": true
+    },
+    {
+      "id": "sleep",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "睡觉"
+        ],
+        "en": [
+          "Sleep"
+        ]
+      },
+      "about": {
+        "zh": "停止走动，闭眼稍稍倾斜，浮出睡眠符号；保留完整站姿轮廓。"
+      },
+      "seconds": 1.2,
+      "lasting": true
+    },
+    {
+      "id": "dizzy",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "晕乎"
+        ],
+        "en": [
+          "Dizzy"
+        ]
+      },
+      "about": {
+        "zh": "眼睛变成旋涡，身体短暂摇晃。"
+      },
+      "seconds": 2.4
+    },
+    {
+      "id": "walk",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "移动"
+        ],
+        "en": [
+          "Walk"
+        ]
+      },
+      "about": {
+        "zh": "在桌面横向移动，双腿交替轻摆。"
+      },
+      "seconds": 2
+    },
+    {
+      "id": "run",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "跑动"
+        ],
+        "en": [
+          "Run"
+        ]
+      },
+      "about": {
+        "zh": "更快地移动，双腿交替摆动的幅度增大。"
+      },
+      "seconds": 2
+    },
+    {
+      "id": "wave",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "打招呼"
+        ],
+        "en": [
+          "Wave"
+        ]
+      },
+      "about": {
+        "zh": "带着微笑左右轻摆身体，以原有举手姿势打招呼。"
+      },
+      "seconds": 1.8
+    },
+    {
+      "id": "bow",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "鞠躬"
+        ],
+        "en": [
+          "Bow"
+        ]
+      },
+      "about": {
+        "zh": "闭眼，上身轻轻下沉并倾斜致意。"
+      },
+      "seconds": 1.7
+    },
+    {
+      "id": "shiver",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "发抖"
+        ],
+        "en": [
+          "Shiver"
+        ]
+      },
+      "about": {
+        "zh": "半身像短暂发抖。"
+      },
+      "seconds": 1.5
+    },
+    {
+      "id": "flap",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "扑腾"
+        ],
+        "en": [
+          "Flap"
+        ]
+      },
+      "about": {
+        "zh": "整个半身像短暂上下抖动。"
+      },
+      "seconds": 1.5
+    },
+    {
+      "id": "dance",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "跳舞"
+        ],
+        "en": [
+          "Dance"
+        ]
+      },
+      "about": {
+        "zh": "循环播放 11 个原作 MV 风格的完整全身舞蹈姿势。"
+      },
+      "seconds": 3
+    },
+    {
+      "id": "bless",
+      "kind": "motion",
+      "names": {
+        "zh": [
+          "应援"
+        ],
+        "en": [
+          "Bless"
+        ]
+      },
+      "about": {
+        "zh": "短暂播放全身舞蹈，身旁亮起粉青色星光。"
+      },
+      "seconds": 2.2
+    }
+  ],
+  "can": {
+    "walk": true
+  },
+  "voice": {
+    "pitch": 1.18
+  },
+  "effects": {
+    "reach": 0.22
+  },
+  "bubble": {
+    "light": {
+      "fill": "#fff5fc",
+      "text": "#57436e",
+      "line": "#dba7d9"
+    },
+    "dark": {
+      "fill": "#2c213a",
+      "text": "#fce6fb",
+      "line": "#a67cc8"
+    }
+  }
+}
